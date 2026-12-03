@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    --bg-canvas: #14171a;
+    --bg-panel: #1c2126;
+    --bg-well: #262d34;
+    --ink-primary: #f4f6f8;
+    --ink-secondary: #9ba6b2;
+    --ink-muted: #6b7684;
+    --accent-sky: #38bdf8;
+    --status-safe: #22c55e;
+    --status-warn: #f59e0b;
+    --status-crit: #f43f5e;
+    --hairline: rgba(244, 246, 248, 0.08);
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
